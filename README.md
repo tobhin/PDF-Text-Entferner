@@ -1,3 +1,5 @@
+# Datenschutzerklärung / Privacy Policy
+
 **DE (Deutsch):** 
 Diese App verarbeitet alle Dokumente (PDFs, Bilder) ausschließlich lokal auf Ihrem Gerät. Es findet keine Übertragung Ihrer Dateien an den Entwickler, Server oder Dritte statt. Die Schwärzung sensibler Daten (Namen, E-Mails, Telefonnummern, Adressen, Bankdaten etc.) erfolgt vollständig offline. Zugriff wird nur auf Funktionen benötigt, die Sie aktiv nutzen: Kamera (Bildaufnahme zur Schwärzung), Speicherzugriff (Dokumente laden/speichern), Dateizugriff (Dokumente aus anderen Apps empfangen). Exportierte Dateien verbleiben in Ihrem Besitz; das Teilen oder Hochladen in Clouds liegt in Ihrer Verantwortung. Eine Weitergabe personenbezogener Daten erfolgt nur, wenn Sie freiwillig Kontakt per E-Mail aufnehmen ([pdf.text.entfern@gmail.com](mailto:pdf.text.entfern@gmail.com)).
 
